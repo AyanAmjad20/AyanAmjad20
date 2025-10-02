@@ -39,7 +39,6 @@
 - 💰 **SpendWise** → Full-stack budgeting app with AWS S3/Textract + Docker (React + Spring Boot + PostgreSQL)  
 - 🌊 **FinShield** → AI-powered tool using YOLOv8 + OpenCV + AIS APIs to detect illegal shark finning  
 - 🧠 **Neurolink** → Cognitive games & caregiver portal (Express + MongoDB + Chart.js)  
-- 🚁 **TMAV OAK-D** → Drone vision system with DepthAI for object detection, depth maps, and distance measurement  
 
 *(More on my [GitHub Repos](https://github.com/AyanAmjad20))*  
 
